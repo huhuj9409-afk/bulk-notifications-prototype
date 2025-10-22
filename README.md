@@ -24,3 +24,5 @@ The `success` flag is `true` only when no recipients fail (`failed === 0`). When
 | `/api/send-sms` | `Sent N SMS message(s) successfully.` | `Sent N SMS message(s) with M failure(s).` |
 
 Clients should inspect the `success` flag (rather than HTTP status) to determine whether every recipient was contacted successfully.
+
+just testing it out
